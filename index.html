@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Houdaifa Yahia Cherif</title>
+<meta name="description" content="Houdaifa Yahia Cherif. M.Sc. in Artificial Intelligence (A+). Multi-task deep learning for coronary angiography, hospital information systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+ --bg:#FAFAF9;--ink:#18181B;--text:#3F3F46;--muted:#71717A;--line:#E7E5E4;--white:#fff;
+ --accent:#4F46E5;--accent-ink:#3730A3;--accent-50:#EEF2FF;--accent-100:#E0E7FF;
+ --teal-50:#ECFEFF;--teal:#0E7490;
+ --amber-50:#FFF7ED;--amber:#C2410C;
+ --green-50:#F0FDF4;--green:#15803D;
+ --r:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Plus Jakarta Sans","Noto Sans KR",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+[data-lang="en"] .ko{display:none!important}
+[data-lang="ko"] .en{display:none!important}
+h1,h2,h3,h4{color:var(--ink);letter-spacing:-.02em;line-height:1.25}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.num{font-variant-numeric:tabular-nums}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(250,250,249,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;color:var(--ink);font-size:17px}
+.logo:hover{text-decoration:none}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14.5px;font-weight:500}
+.nav ul a{color:var(--muted)}
+.nav ul a:hover{color:var(--ink);text-decoration:none}
+.lang{font:inherit;font-size:13px;font-weight:600;color:var(--accent-ink);background:var(--accent-50);border:0;border-radius:999px;padding:8px 14px;cursor:pointer;transition:background .15s}
+.lang:hover{background:var(--accent-100)}
+
+/* hero */
+.hero{padding:56px 0 40px}
+.hero-card{background:var(--accent-50);border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 220px;gap:40px;align-items:center}
+.kicker{font-size:14px;font-weight:600;color:var(--accent-ink)}
+.hero h1{font-size:44px;margin-top:8px}
+.hero .role{font-size:19px;font-weight:600;color:var(--ink);margin-top:10px}
+.hero p.intro{margin-top:14px;max-width:58ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;border-radius:999px;padding:11px 20px;transition:transform .15s,background .15s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-ink)}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.ghost:hover{background:#F4F4F5}
+.photo{width:220px;height:260px;border-radius:20px;object-fit:cover;background:var(--accent-100)}
+.initials{display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:800;color:var(--accent)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.stat{background:#fff;border-radius:var(--r);padding:20px 22px}
+.stat b{display:block;font-size:30px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.stat span{font-size:13.5px;color:var(--muted)}
+
+/* sections */
+section{padding:64px 0 8px}
+.label{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+h2{font-size:32px;margin:8px 0 26px}
+
+/* research */
+.research{background:#fff;border-radius:24px;padding:40px}
+.research h3{font-size:24px;max-width:30ch}
+.meta{font-size:14px;color:var(--muted);margin-top:10px}
+.research .lead{margin-top:18px;max-width:70ch}
+
+.pipeline{display:flex;align-items:stretch;gap:0;margin:30px 0 8px;flex-wrap:wrap}
+.step{flex:1 1 0;min-width:130px;background:var(--accent-50);border-radius:12px;padding:14px 16px;font-size:14px}
+.step b{display:block;color:var(--ink);font-size:14.5px}
+.step span{color:var(--muted);font-size:13px}
+.arrow{display:flex;align-items:center;justify-content:center;width:34px;color:var(--accent);font-weight:700}
+.heads{display:grid;gap:8px}
+.heads .h{background:var(--accent);color:#fff;border-radius:10px;padding:9px 12px;font-size:13.5px;font-weight:600}
+
+h4{font-size:17px;margin:34px 0 14px}
+.contrib{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;counter-reset:c}
+.c{background:var(--bg);border-radius:12px;padding:18px 18px 18px 58px;position:relative;transition:background .2s}
+.c:hover{background:var(--accent-50)}
+.c::before{counter-increment:c;content:counter(c);position:absolute;left:18px;top:18px;width:28px;height:28px;border-radius:8px;background:var(--accent);color:#fff;font-size:13.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.c b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+.c p{font-size:14.5px}
+
+.bars{display:grid;gap:22px}
+.metric-row .top{display:flex;justify-content:space-between;font-size:14.5px;margin-bottom:8px}
+.metric-row .top b{color:var(--ink)}
+.track{background:var(--bg);border-radius:999px;height:12px;position:relative;margin-bottom:6px;overflow:hidden}
+.fill{height:100%;border-radius:999px;width:0;transition:width 1.1s cubic-bezier(.16,1,.3,1)}
+.fill.base{background:#D4D4D8}
+.fill.ours{background:var(--accent)}
+.in .fill{width:var(--w)}
+.legend{display:flex;gap:18px;font-size:13px;color:var(--muted);margin-top:4px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+.extra{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.extra div{background:var(--accent-50);border-radius:12px;padding:16px 18px}
+.extra b{display:block;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+.extra span{font-size:13.5px;color:var(--muted)}
+.question{margin-top:26px;background:var(--ink);color:#E4E4E7;border-radius:16px;padding:22px 24px}
+.question b{color:#fff}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{background:var(--bg);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:500;color:var(--text)}
+
+/* projects */
+.projects{display:grid;gap:22px}
+.proj{border-radius:24px;padding:36px;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.proj:hover{transform:translateY(-3px)}
+.proj.teal{background:var(--teal-50)} .proj.teal .tagline{color:var(--teal)}
+.proj.amber{background:var(--amber-50)} .proj.amber .tagline{color:var(--amber)}
+.proj.green{background:var(--green-50)} .proj.green .tagline{color:var(--green)}
+.tagline{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.proj h3{font-size:24px;margin-top:8px}
+.proj .desc{margin-top:12px;max-width:70ch}
+.proj .chip{background:rgba(255,255,255,.75)}
+.cols{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+.box{background:rgba(255,255,255,.75);border-radius:14px;padding:18px}
+.box b{display:block;color:var(--ink);margin-bottom:4px;font-size:15px}
+.box p{font-size:14.5px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:22px}
+.flow .s{background:#fff;border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:600;color:var(--ink)}
+.flow .a{color:var(--muted);font-weight:700}
+.outcomes{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.outcomes div{background:#fff;border-radius:14px;padding:14px 18px;flex:1 1 180px}
+.outcomes b{display:block;font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums}
+.outcomes span{font-size:13.5px;color:var(--muted)}
+.more{margin-top:22px;font-size:15px;color:var(--muted)}
+
+/* background */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:#fff;border-radius:20px;padding:30px}
+.panel h3{font-size:18px;margin-bottom:18px}
+.entry{padding:14px 0}
+.entry + .entry{border-top:1px solid var(--line)}
+.entry .t{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.entry b{color:var(--ink);font-size:15.5px}
+.entry .d{font-size:13.5px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry p{font-size:14.5px;color:var(--muted);margin-top:2px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.sk{background:#fff;border-radius:16px;padding:20px}
+.sk b{display:block;color:var(--ink);margin-bottom:6px}
+.sk p{font-size:14.5px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--accent);color:#E0E7FF;border-radius:24px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center}
+.contact h2{color:#fff;margin:0 0 10px}
+.contact a{color:#fff;font-weight:600}
+.contact ul{list-style:none;display:grid;gap:10px}
+.refs{font-size:14px;margin-top:14px;color:#C7D2FE}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:44px 0}
+
+/* motion */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .js .reveal{opacity:1;transform:none;transition:none}
+ .fill{transition:none}
+ .proj:hover,.btn:hover{transform:none}
+}
+
+@media (max-width:880px){
+ .nav ul{display:none}
+ .hero-card{grid-template-columns:1fr;padding:32px}
+ .photo{order:-1;width:120px;height:140px}
+ .hero h1{font-size:34px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .contrib,.cols,.two,.skills,.extra,.contact{grid-template-columns:1fr}
+ .research,.proj,.contact{padding:26px}
+ .pipeline{flex-direction:column}
+ .arrow{width:auto;height:26px;transform:rotate(90deg)}
+ h2{font-size:27px}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+ <div class="wrap">
+  <a class="logo" href="#top">H. Yahia Cherif</a>
+  <ul>
+   <li><a href="#research"><span class="en">Research</span><span class="ko">연구</span></a></li>
+   <li><a href="#projects"><span class="en">Projects</span><span class="ko">프로젝트</span></a></li>
+   <li><a href="#background"><span class="en">Background</span><span class="ko">학력·경력</span></a></li>
+   <li><a href="#contact"><span class="en">Contact</span><span class="ko">연락처</span></a></li>
+  </ul>
+  <button class="lang" id="langBtn" type="button" aria-label="Switch language">한국어</button>
+ </div>
+</div>
+
+<main class="wrap" id="top">
+
+<div class="hero">
+ <div class="hero-card reveal">
+  <div>
+   <p class="kicker"><span class="en">Prospective PhD student in Artificial Intelligence</span><span class="ko">인공지능 박사과정 지원자</span></p>
+   <h1><span class="en">Houdaifa Yahia Cherif</span><span class="ko">후다이파 야히아 셰리프</span></h1>
+   <p class="role"><span class="en">AI researcher and full-stack engineer in medical imaging</span><span class="ko">의료 영상 분야 AI 연구자 · 풀스택 엔지니어</span></p>
+   <p class="intro en">I build deep learning models for coronary angiography and the software hospitals run on. My master's thesis proposed GCT-Net, one network that segments coronary vessels, finds stenosis and measures it, trained on clinical data we collected in Algeria. I currently study Korean at Yeungjin University in Daegu.</p>
+   <p class="intro ko">관상동맥 조영 영상을 위한 딥러닝 모델과 병원이 사용하는 소프트웨어를 만듭니다. 석사 논문에서는 혈관 분할, 협착 검출, 협착 측정을 하나로 수행하는 GCT-Net을 제안했으며, 알제리에서 직접 수집한 임상 데이터로 학습했습니다. 현재 대구 영진전문대학교에서 한국어를 공부하고 있습니다.</p>
+   <div class="actions">
+    <a class="btn primary" href="cv.pdf" target="_blank" rel="noopener"><span class="en">Download CV</span><span class="ko">이력서 다운로드</span></a>
+    <a class="btn ghost" href="mailto:yahia.cherif.houdiafa@gmail.com">Email</a>
+    <a class="btn ghost" href="https://github.com/hodaifayahia" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/houdaifa-yahia-cherif-bba5462a7" target="_blank" rel="noopener">LinkedIn</a>
+   </div>
+  </div>
+  <img class="photo" src="photo.jpg" alt="Houdaifa Yahia Cherif" onerror="var d=document.createElement('div');d.className='photo initials';d.textContent='HY';this.replaceWith(d)">
+ </div>
+ <div class="stats">
+  <div class="stat reveal" style="--d:0ms"><b>A+</b><span><span class="en">M.Sc. in AI</span><span class="ko">인공지능 석사 성적</span></span></div>
+  <div class="stat reveal" style="--d:80ms"><b><span class="count" data-to="31" data-prefix="+" data-suffix="%">+31%</span></b><span><span class="en">Stenosis Dice vs. baseline</span><span class="ko">기준 대비 협착 Dice 향상</span></span></div>
+  <div class="stat reveal" style="--d:160ms"><b><span class="count" data-to="42" data-suffix="+">42+</span></b><span><span class="en">Hospital modules in production</span><span class="ko">운영 중인 병원 시스템 모듈</span></span></div>
+  <div class="stat reveal" style="--d:240ms"><b><span class="count" data-to="70" data-prefix="~" data-suffix="%">~70%</span></b><span><span class="en">Physician productivity gain</span><span class="ko">의사 생산성 향상</span></span></div>
+ </div>
+</div>
+
+<section id="research">
+ <p class="label"><span class="en">Research</span><span class="ko">연구</span></p>
+ <h2><span class="en">Master's thesis</span><span class="ko">석사 논문</span></h2>
+ <div class="research reveal">
+  <h3><span class="en">GCT-Net: A Multi-Source / Multi-Task Deep Learning System for Non-Invasive Detection and Estimation of Coronary Artery Stenosis</span><span class="ko">GCT-Net: 관상동맥 협착의 비침습적 검출 및 정도 추정을 위한 다중 소스·다중 작업 딥러닝 시스템</span></h3>
+  <p class="meta"><span class="en">University of Ghardaia · 2025–2026 · Grade A+ · With Hocine Harrouzi · Supervisor: Dr. Slimane Oulad-Naoui · Co-supervisor: Abderrahmane Cherif</span><span class="ko">가르다이아 대학교 · 2025–2026 · 성적 A+ · 공동 연구: Hocine Harrouzi · 지도교수: Slimane Oulad-Naoui 박사 · 공동 지도: Abderrahmane Cherif</span></p>
+  <p class="lead en">Cardiologists measure narrowed coronary arteries on X-ray angiograms (quantitative coronary analysis, QCA). Most tools split this into three models run in sequence, so an early error carries into the next step. We built and compared three designs on a 200-patient dataset collected in the clinic's catheterisation lab: a sequential baseline, one multi-task network (GCT-Net), and a multi-source version that also reads the ECG and the procedural report.</p>
+  <p class="lead ko">심장내과 의사는 X선 관상동맥 조영 영상에서 좁아진 혈관을 측정합니다(정량적 관상동맥 분석, QCA). 대부분의 도구는 이를 세 개의 모델로 순차 처리하기 때문에 앞 단계의 오류가 다음 단계로 전달됩니다. 병원 심도자실에서 수집한 200명 환자 데이터로 세 가지 구조를 설계·비교했습니다: 순차 기준 모델, 하나의 다중 작업 네트워크(GCT-Net), 심전도와 시술 보고서까지 활용하는 다중 소스 버전.</p>
+
+  <div class="pipeline">
+   <div class="step reveal" style="--d:0ms"><b><span class="en">Raw DICOM cine</span><span class="ko">원본 DICOM 영상</span></b><span><span class="en">auto best-frame selection</span><span class="ko">최적 프레임 자동 선택</span></span></div>
+   <div class="arrow reveal" style="--d:120ms">→</div>
+   <div class="step reveal" style="--d:240ms"><b><span class="en">Shared MaxViT encoder</span><span class="ko">공유 MaxViT 인코더</span></b><span><span class="en">+ ECG through FiLM</span><span class="ko">+ FiLM으로 심전도 융합</span></span></div>
+   <div class="arrow reveal" style="--d:360ms">→</div>
+   <div class="heads reveal" style="--d:480ms">
+    <div class="h"><span class="en">Vessel mask</span><span class="ko">혈관 마스크</span></div>
+    <div class="h"><span class="en">Stenosis mask</span><span class="ko">협착 마스크</span></div>
+    <div class="h"><span class="en">%DS + length ± 90% interval</span><span class="ko">%DS + 길이 ± 90% 구간</span></div>
+   </div>
+  </div>
+
+  <h4><span class="en">Contributions</span><span class="ko">기여</span></h4>
+  <div class="contrib">
+   <div class="c reveal" style="--d:0ms"><b><span class="en">One network, three tasks</span><span class="ko">하나의 네트워크, 세 가지 작업</span></b><p class="en">To our knowledge, the first model on X-ray angiography that learns vessel segmentation, stenosis localisation and continuous QCA together, end to end.</p><p class="ko">저희가 아는 한, X선 조영 영상에서 혈관 분할, 협착 검출, 연속 QCA를 엔드투엔드로 함께 학습한 최초의 모델입니다.</p></div>
+   <div class="c reveal" style="--d:80ms"><b><span class="en">Lesion-aware ROI pooling</span><span class="ko">병변 인식 ROI 풀링</span></b><p class="en">A stenosis is under 1% of the image, so the measuring head pools features only inside the predicted lesion.</p><p class="ko">협착은 영상의 1% 미만이므로 측정 헤드가 예측된 병변 내부의 특징만 사용합니다.</p></div>
+   <div class="c reveal" style="--d:0ms"><b><span class="en">Stop-gradient protection</span><span class="ko">Stop-gradient 보호</span></b><p class="en">Measurement reads the lesion map but cannot change it, so it never distorts localisation.</p><p class="ko">측정은 병변 지도를 읽지만 변경하지 못하므로 위치 검출을 왜곡하지 않습니다.</p></div>
+   <div class="c reveal" style="--d:80ms"><b><span class="en">Learning from incomplete labels</span><span class="ko">불완전한 레이블 학습</span></b><p class="en">Uncertainty weighting and per-sample validity flags let one model learn from manual masks, pseudo-labels and DICOM tags.</p><p class="ko">불확실성 가중치와 샘플별 유효성 플래그로 수동 마스크, 의사 레이블, DICOM 태그를 함께 학습합니다.</p></div>
+   <div class="c reveal" style="--d:0ms"><b><span class="en">Multi-source fusion</span><span class="ko">다중 소스 융합</span></b><p class="en">ECG features enter through FiLM; LLM-parsed procedural reports supervise four extra clinical heads.</p><p class="ko">심전도 특징을 FiLM으로 주입하고, LLM으로 분석한 시술 보고서로 4개의 임상 헤드를 학습합니다.</p></div>
+   <div class="c reveal" style="--d:80ms"><b><span class="en">Calibrated intervals</span><span class="ko">보정된 예측 구간</span></b><p class="en">Split-conformal prediction gives every measurement a 90% interval.</p><p class="ko">분할 컨포멀 예측으로 모든 측정값에 90% 구간을 제공합니다.</p></div>
+  </div>
+
+  <h4><span class="en">Results</span><span class="ko">결과</span></h4>
+  <div class="bars reveal">
+   <div class="metric-row">
+    <div class="top"><span><span class="en">Stenosis Dice (higher is better)</span><span class="ko">협착 Dice (높을수록 좋음)</span></span><b class="num">0.465 → 0.610</b></div>
+    <div class="track"><div class="fill base" style="--w:46.5%"></div></div>
+    <div class="track"><div class="fill ours" style="--w:61%"></div></div>
+   </div>
+   <div class="metric-row">
+    <div class="top"><span><span class="en">%DS error, MAE (lower is better)</span><span class="ko">%DS 오차, MAE (낮을수록 좋음)</span></span><b class="num">18.90 → 11.73 pp</b></div>
+    <div class="track"><div class="fill base" style="--w:75.6%"></div></div>
+    <div class="track"><div class="fill ours" style="--w:46.9%"></div></div>
+   </div>
+   <div class="metric-row">
+    <div class="top"><span><span class="en">Lesion-length error, MAE (lower is better)</span><span class="ko">병변 길이 오차, MAE (낮을수록 좋음)</span></span><b class="num">5.70 → 4.51 mm</b></div>
+    <div class="track"><div class="fill base" style="--w:71.3%"></div></div>
+    <div class="track"><div class="fill ours" style="--w:56.4%"></div></div>
+   </div>
+   <div class="legend"><span><i style="background:#D4D4D8"></i><span class="en">Sequential baseline</span><span class="ko">순차 기준 모델</span></span><span><i style="background:var(--accent)"></i>GCT-Net</span></div>
+  </div>
+
+  <div class="extra">
+   <div class="reveal" style="--d:0ms"><b>0.523</b><span><span class="en">Dice on 300 unseen ARCADE images (external)</span><span class="ko">외부 ARCADE 영상 300장 Dice</span></span></div>
+   <div class="reveal" style="--d:80ms"><b>95.2% / 100%</b><span><span class="en">Interval coverage for %DS / length (90% target)</span><span class="ko">%DS / 길이 구간 포함률 (목표 90%)</span></span></div>
+   <div class="reveal" style="--d:160ms"><b><span class="en">Web app</span><span class="ko">웹 앱</span></b><span><span class="en">Raw DICOM in, structured QCA report out</span><span class="ko">원본 DICOM 입력, QCA 보고서 출력</span></span></div>
+  </div>
+
+  <div class="question reveal">
+   <span class="en"><b>The question I want to study next.</b> Adding ECG and report supervision widened the clinical output but lowered imaging accuracy at this data size (Dice 0.520 vs 0.610). I want to understand when extra clinical sources help a model instead of competing with it.</span>
+   <span class="ko"><b>다음에 연구하고 싶은 질문.</b> 심전도와 보고서 지도 학습을 추가하자 임상 출력은 넓어졌지만, 현재 데이터 규모에서는 영상 정확도가 낮아졌습니다(Dice 0.520 대 0.610). 추가 임상 정보가 모델과 경쟁하지 않고 도움이 되는 조건을 이해하고 싶습니다.</span>
+  </div>
+
+  <div class="chips"><span class="chip">PyTorch</span><span class="chip">MaxViT</span><span class="chip">U-Net</span><span class="chip">FiLM</span><span class="chip">Conformal prediction</span><span class="chip">DICOM</span><span class="chip">NeuroKit2</span></div>
+ </div>
+</section>
+
+<section id="projects">
+ <p class="label"><span class="en">Projects</span><span class="ko">프로젝트</span></p>
+ <h2><span class="en">Systems running in a real clinic</span><span class="ko">실제 병원에서 운영 중인 시스템</span></h2>
+ <div class="projects">
+
+  <article class="proj teal reveal">
+   <p class="tagline"><span class="en">Medical imaging · In production</span><span class="ko">의료 영상 · 운영 중</span></p>
+   <h3><span class="en">RIS / PACS and DICOM Worklist Server</span><span class="ko">RIS / PACS 및 DICOM 워크리스트 서버</span></h3>
+   <p class="desc en">A radiology system built in-house at Clinique des Oasis instead of buying a commercial product. It handles the full path from exam request to signed report.</p>
+   <p class="desc ko">Clinique des Oasis에서 상용 제품 대신 자체 개발한 영상의학 시스템으로, 검사 요청부터 서명된 판독 보고서까지 전 과정을 처리합니다.</p>
+   <div class="flow">
+    <span class="s reveal" style="--d:0ms"><span class="en">Exam request</span><span class="ko">검사 요청</span></span><span class="a reveal" style="--d:80ms">→</span>
+    <span class="s reveal" style="--d:160ms"><span class="en">Worklist to machine</span><span class="ko">장비로 워크리스트 전송</span></span><span class="a reveal" style="--d:240ms">→</span>
+    <span class="s reveal" style="--d:320ms"><span class="en">Images to PACS</span><span class="ko">PACS로 영상 저장</span></span><span class="a reveal" style="--d:400ms">→</span>
+    <span class="s reveal" style="--d:480ms"><span class="en">Signed report</span><span class="ko">판독 보고서</span></span><span class="a reveal" style="--d:560ms">→</span>
+    <span class="s reveal" style="--d:640ms"><span class="en">Patient record + billing</span><span class="ko">환자 기록 + 수납</span></span>
+   </div>
+   <div class="cols">
+    <div class="box"><b>RIS</b><p class="en">Requests from consultation, emergency and inpatient services; scheduling by modality, room and radiologist; real-time tracking.</p><p class="ko">진료·응급·입원 부서의 요청, 장비·검사실·판독의별 일정, 실시간 추적.</p></div>
+    <div class="box"><b><span class="en">Worklist server</span><span class="ko">워크리스트 서버</span></b><p class="en">Sends patient and exam data automatically to X-ray, CT, MRI and ultrasound machines.</p><p class="ko">환자·검사 정보를 X-ray, CT, MRI, 초음파 장비로 자동 전송.</p></div>
+    <div class="box"><b>PACS</b><p class="en">DICOM connection to the machines, central archive and a web viewer in every department.</p><p class="ko">DICOM 장비 연동, 중앙 아카이브, 모든 부서의 웹 뷰어.</p></div>
+    <div class="box"><b><span class="en">HIS integration</span><span class="ko">HIS 연동</span></b><p class="en">One patient identity across the clinic; images and reports in the health record; exams linked to billing.</p><p class="ko">병원 전체 단일 환자 식별, 의무기록 내 영상·판독, 검사와 수납 연결.</p></div>
+   </div>
+   <div class="outcomes">
+    <div><b>4</b><span><span class="en">Modalities connected</span><span class="ko">연동 장비 종류</span></span></div>
+    <div><b>0</b><span><span class="en">Patient data re-typed at the machines</span><span class="ko">장비에서의 환자 정보 재입력</span></span></div>
+    <div><b>0</b><span><span class="en">Patient identity errors on imaging exams</span><span class="ko">영상 검사의 환자 식별 오류</span></span></div>
+   </div>
+   <div class="chips"><span class="chip">DICOM</span><span class="chip">DICOM MWL</span><span class="chip">HL7</span><span class="chip">GE Centricity</span><span class="chip">Laravel</span></div>
+  </article>
+
+  <article class="proj amber reveal">
+   <p class="tagline"><span class="en">Hospital software · In production</span><span class="ko">병원 소프트웨어 · 운영 중</span></p>
+   <h3><span class="en">Hospital Information System</span><span class="ko">병원정보시스템 (HIS)</span></h3>
+   <p class="desc en">Co-architected with the development team: 42+ modules that run the whole clinic from admission to accounting, with every department working from the same data.</p>
+   <p class="desc ko">개발팀과 공동 설계한 42개 이상 모듈의 시스템으로, 접수부터 회계까지 병원 전체를 운영하며 모든 부서가 같은 데이터로 일합니다.</p>
+   <div class="cols">
+    <div class="box"><b><span class="en">Patient journey</span><span class="ko">환자 여정</span></b><p class="en">Admission, health records, appointments, consultations, emergency, inpatient and beds, discharge.</p><p class="ko">접수, 의무기록, 예약, 진료, 응급, 입원·병상, 퇴원.</p></div>
+    <div class="box"><b><span class="en">Clinical and diagnostics</span><span class="ko">임상 및 진단</span></b><p class="en">Prescriptions, nursing, operating room, maternity, laboratory with analyser integration, imaging, pharmacy.</p><p class="ko">처방, 간호, 수술실, 산과, 장비 연동 검사실, 영상, 약국.</p></div>
+    <div class="box"><b><span class="en">Finance, logistics and HR</span><span class="ko">재무·물류·인사</span></b><p class="en">Billing, insurance, accounting, dashboards, inventory, purchasing, staff scheduling.</p><p class="ko">수납, 보험, 회계, 대시보드, 재고, 구매, 근무 일정.</p></div>
+    <div class="box"><b><span class="en">Shared core</span><span class="ko">공통 핵심 계층</span></b><p class="en">Role-based access control, audit trails, archiving, notifications between departments.</p><p class="ko">역할 기반 접근 제어, 감사 추적, 아카이빙, 부서 간 알림.</p></div>
+   </div>
+   <p class="desc en" style="margin-top:18px">I gathered requirements from doctors, nurses and administration, designed REST APIs and core modules, wrote tests first (PHPUnit, E2E) and rolled the system out module by module with staff training.</p>
+   <p class="desc ko" style="margin-top:18px">의사, 간호사, 행정 직원의 요구사항을 수집하고, REST API와 핵심 모듈을 설계했으며, 테스트를 먼저 작성하고(PHPUnit, E2E) 직원 교육과 함께 모듈 단위로 도입했습니다.</p>
+   <div class="outcomes">
+    <div><b>42+</b><span><span class="en">Modules in production</span><span class="ko">운영 중인 모듈</span></span></div>
+    <div><b>~70%</b><span><span class="en">Physician productivity gain from the consultation module</span><span class="ko">진료 모듈로 인한 의사 생산성 향상</span></span></div>
+   </div>
+   <div class="chips"><span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">REST APIs</span><span class="chip">HL7</span><span class="chip">RBAC</span></div>
+  </article>
+
+  <article class="proj green reveal">
+   <p class="tagline"><span class="en">AI product · Live</span><span class="ko">AI 제품 · 서비스 중</span></p>
+   <h3>GHASIDO</h3>
+   <p class="desc en">An English training platform for hotel staff. They practise guest conversations with an AI guest by voice and text and get structured feedback after each attempt. I built it from idea to live service, with per-hotel usage limits and three roles: hotel admin, manager and employee. <a href="https://ghasido.com" target="_blank" rel="noopener">ghasido.com</a></p>
+   <p class="desc ko">호텔 직원을 위한 영어 교육 플랫폼입니다. AI 고객과 음성·텍스트로 대화를 연습하고 매 시도 후 구조화된 피드백을 받습니다. 아이디어부터 실제 서비스까지 개발했으며, 호텔별 사용량 제한과 세 가지 역할(호텔 관리자, 매니저, 직원)을 갖추었습니다. <a href="https://ghasido.com" target="_blank" rel="noopener">ghasido.com</a></p>
+   <div class="chips"><span class="chip">React</span><span class="chip">LLM APIs</span><span class="chip">Structured outputs</span><span class="chip">Voice</span></div>
+  </article>
+ </div>
+ <p class="more"><span class="en">Also: an AI agent with RAG over live hospital data (Python, LangChain, Qwen), an HR leave and attendance system (Node.js, PostgreSQL), and the clinic's appointment system.</span><span class="ko">기타: 실제 병원 데이터에 RAG로 연결된 AI 에이전트(Python, LangChain, Qwen), 인사 근태·휴가 시스템(Node.js, PostgreSQL), 병원 예약 시스템.</span></p>
+</section>
+
+<section id="background">
+ <p class="label"><span class="en">Background</span><span class="ko">배경</span></p>
+ <h2><span class="en">Education and experience</span><span class="ko">학력 및 경력</span></h2>
+ <div class="two">
+  <div class="panel reveal">
+   <h3><span class="en">Education</span><span class="ko">학력</span></h3>
+   <div class="entry"><div class="t"><b><span class="en">Korean language program</span><span class="ko">한국어 연수 과정</span></b><span class="d"><span class="en">Current</span><span class="ko">재학 중</span></span></div><p><span class="en">Yeungjin University, Daegu</span><span class="ko">영진전문대학교, 대구</span></p></div>
+   <div class="entry"><div class="t"><b><span class="en">M.Sc. Computer Science, AI</span><span class="ko">컴퓨터과학 석사 (인공지능)</span></b><span class="d">2024–2026</span></div><p><span class="en">University of Ghardaia, Algeria · Grade A+</span><span class="ko">가르다이아 대학교, 알제리 · 성적 A+</span></p></div>
+   <div class="entry"><div class="t"><b><span class="en">B.Sc. Computer Science</span><span class="ko">컴퓨터과학 학사</span></b><span class="d">2021–2024</span></div><p><span class="en">University of Ghardaia, Algeria</span><span class="ko">가르다이아 대학교, 알제리</span></p></div>
+  </div>
+  <div class="panel reveal" style="--d:100ms">
+   <h3><span class="en">Experience</span><span class="ko">경력</span></h3>
+   <div class="entry"><div class="t"><b><span class="en">Full-Stack Developer</span><span class="ko">풀스택 개발자</span></b><span class="d"><span class="en">Aug 2025 – Dec 2026</span><span class="ko">2025.08 – 2026.12</span></span></div><p><span class="en">Clinique des Oasis · HIS, RIS/PACS, worklist server, staff training</span><span class="ko">Clinique des Oasis · HIS, RIS/PACS, 워크리스트 서버, 직원 교육</span></p></div>
+   <div class="entry"><div class="t"><b><span class="en">Full-Stack Developer Intern</span><span class="ko">풀스택 개발 인턴</span></b><span class="d"><span class="en">Jan – Apr 2025</span><span class="ko">2025.01 – 2025.04</span></span></div><p><span class="en">Clinique des Oasis · Appointment management system</span><span class="ko">Clinique des Oasis · 예약 관리 시스템</span></p></div>
+   <div class="entry"><div class="t"><b><span class="en">Online AI Instructor</span><span class="ko">온라인 AI 강사</span></b></div><p><span class="en">Taught AI concepts to students online</span><span class="ko">온라인으로 학생들에게 AI 개념 강의</span></p></div>
+  </div>
+ </div>
+ <div class="skills">
+  <div class="sk reveal"><b><span class="en">Machine learning</span><span class="ko">머신러닝</span></b><p>PyTorch, MaxViT, U-Net, multi-task learning, FiLM, conformal prediction, RAG, LangChain</p></div>
+  <div class="sk reveal" style="--d:80ms"><b><span class="en">Medical data and software</span><span class="ko">의료 데이터·소프트웨어</span></b><p>DICOM, DICOM MWL, HL7, EHR, Python, TypeScript, PHP, SQL, Laravel, Node.js, React</p></div>
+  <div class="sk reveal" style="--d:160ms"><b><span class="en">Languages</span><span class="ko">언어</span></b><p><span class="en">Arabic (native), English (professional), Korean (learning)</span><span class="ko">아랍어 (모국어), 영어 (업무 가능), 한국어 (학습 중)</span></p></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="contact reveal">
+  <div>
+   <h2><span class="en">Get in touch</span><span class="ko">연락하기</span></h2>
+   <p><span class="en">I am looking for PhD positions in medical AI and computer vision.</span><span class="ko">의료 AI와 컴퓨터 비전 분야의 박사과정을 찾고 있습니다.</span></p>
+   <p class="refs"><span class="en">References: Dr. Slimane Oulad-Naoui (thesis supervisor, University of Ghardaia) and Mustapha Abdelaziz (IT Manager, Clinique des Oasis). Contact details on request.</span><span class="ko">추천인: Slimane Oulad-Naoui 박사 (논문 지도교수, 가르다이아 대학교), Mustapha Abdelaziz (Clinique des Oasis IT 매니저). 연락처는 요청 시 제공합니다.</span></p>
+  </div>
+  <ul>
+   <li><a href="mailto:yahia.cherif.houdiafa@gmail.com">yahia.cherif.houdiafa@gmail.com</a></li>
+   <li><a href="https://github.com/hodaifayahia" target="_blank" rel="noopener">github.com/hodaifayahia</a></li>
+   <li><a href="https://www.linkedin.com/in/houdaifa-yahia-cherif-bba5462a7" target="_blank" rel="noopener">LinkedIn</a></li>
+   <li><span class="en">Daegu, South Korea</span><span class="ko">대한민국 대구</span></li>
+  </ul>
+ </div>
+</section>
+
+</main>
+<footer>© 2026 Houdaifa Yahia Cherif</footer>
+
+<script>
+(function(){
+ var root=document.documentElement,btn=document.getElementById('langBtn');
+ function setLang(l){
+  root.setAttribute('data-lang',l);root.setAttribute('lang',l);
+  btn.textContent=l==='en'?'한국어':'English';
+  try{localStorage.setItem('lang',l);}catch(e){}
+ }
+ var saved='en';
+ try{saved=localStorage.getItem('lang')||'en';}catch(e){}
+ setLang(saved);
+ btn.addEventListener('click',function(){setLang(root.getAttribute('data-lang')==='en'?'ko':'en');});
+
+ var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function count(el){
+  var to=+el.dataset.to,pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';
+  if(reduce){el.textContent=pre+to+suf;return;}
+  var t0=null,dur=1000;
+  function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);var v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=pre+v+suf;if(p<1)requestAnimationFrame(step);}
+  requestAnimationFrame(step);
+ }
+ var items=document.querySelectorAll('.reveal');
+ if(!('IntersectionObserver' in window)){items.forEach(function(e){e.classList.add('in')});document.querySelectorAll('.count').forEach(count);return;}
+ var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+   if(en.isIntersecting){
+    en.target.classList.add('in');
+    en.target.querySelectorAll('.count').forEach(count);
+    io.unobserve(en.target);
+   }
+  });
+ },{threshold:.15});
+ items.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
